@@ -1,0 +1,7 @@
+{
+  "name": "LogiCheck AI - Vérificateur de Commandes",
+  "description": "Assistant intelligent de contrôle qualité logistique. Compare les scans produits avec les bons de préparation PDF via l'IA Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
